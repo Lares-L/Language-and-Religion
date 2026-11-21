@@ -25,6 +25,18 @@ const MATERIALS_TAG = "materials";
 const MATERIALS_BASE = "https://github.com/Lares-L/Language-and-Religion/releases/download/" + MATERIALS_TAG + "/";
 
 const MATERIALS = {
+  bons: [
+    { file: "bons-scialabba-mambelli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "12.8 MB" }
+  ],
+  scialabba: [
+    { file: "bons-scialabba-mambelli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "12.8 MB" }
+  ],
+  mambelli: [
+    { file: "bons-scialabba-mambelli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "12.8 MB" }
+  ],
+  mari: [
+    { file: "mari-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "2.1 MB" }
+  ],
   depoli: [
     { file: "depoli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "347 KB" }
   ],
