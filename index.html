@@ -359,6 +359,9 @@
   .talk-title{font-size:18.5px;line-height:1.35;margin-bottom:0.4rem}
   .talk-row.clickable .talk-title{text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px;transition:text-decoration-color .2s}
   .talk-row.clickable:hover .talk-title{text-decoration-color:var(--green-deep)}
+  .talk-material{display:inline-flex;align-items:baseline;gap:0.5rem;margin-top:0.2rem;padding:0.3rem 0.75rem;border:1px solid var(--border);border-radius:999px;font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--green-deep);text-decoration:none;transition:border-color .15s ease}
+  .talk-material:hover{border-color:var(--green-deep)}
+  .talk-material .tm-meta{font-size:9px;color:var(--muted)}
   .talk-speakers{color:var(--green-deep);font-size:17px;font-weight:600}
   .talk-speakers .sp{cursor:pointer}
   .talk-speakers .sp:hover{text-decoration:underline}
@@ -1094,7 +1097,8 @@ const DAYS = [
         time: "09:30 – 09:50",
         slots: [
           { time: "09:30 – 09:45", type: "info", title: "Institutional greetings" },
-          { time: "09:45 – 09:50", type: "info", title: "Introduction" }
+          { time: "09:45 – 09:50", type: "info", title: "Introduction",
+            material: { file: "opening-remarks.pdf", label: { en: "Opening remarks", it: "Opening remarks" }, meta: "PDF · 153 KB" } }
         ]
       },
       {
@@ -1332,6 +1336,7 @@ function renderSchedule() {
             </div>
             <div class="talk-title">${title}</div>
             ${speakersHtml ? `<div class="talk-speakers">${speakersHtml}</div>` : ""}
+            ${slot.material ? `<a class="talk-material" href="https://github.com/Lares-L/Language-and-Religion/releases/download/materials/${encodeURIComponent(slot.material.file)}" target="_blank" rel="noopener" download>${slot.material.label[currentLang] || slot.material.label.en} <span class="tm-meta">${slot.material.meta || ""}</span> &#8595;</a>` : ""}
           </div>
           <div class="talk-abstract${abstract ? "" : " empty"}">${abstract ? escapeHtml(abstract) : ""}
             ${abstract ? `<span class="talk-abstract-link" data-speakers="${speakers.map(sp => sp.id).join(",")}">${t("talk.view_details")}</span>` : ""}
