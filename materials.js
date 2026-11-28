@@ -25,43 +25,10 @@ const MATERIALS_TAG = "materials";
 const MATERIALS_BASE = "https://github.com/Lares-L/Language-and-Religion/releases/download/" + MATERIALS_TAG + "/";
 
 const MATERIALS = {
-  // Temporarily hidden (file still in the release): Bons, Scialabba, Mambelli
-  // bons: [
-  //   { file: "bons-scialabba-mambelli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "12.8 MB" }
-  // ],
-  // scialabba: [
-  //   { file: "bons-scialabba-mambelli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "12.8 MB" }
-  // ],
-  // mambelli: [
-  //   { file: "bons-scialabba-mambelli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "12.8 MB" }
-  // ],
-  mari: [
-    { file: "mari-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "2.1 MB" }
-  ],
-  depoli: [
-    { file: "depoli-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "347 KB" }
-  ],
-  licciardello: [
-    { file: "licciardello-dozza-handout.pdf", title: { en: "Handout", it: "Handout" }, type: "PDF", size: "381 KB" },
-    { file: "licciardello-dozza-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "3.6 MB" }
-  ],
-  dozza: [
-    { file: "licciardello-dozza-handout.pdf", title: { en: "Handout", it: "Handout" }, type: "PDF", size: "381 KB" },
-    { file: "licciardello-dozza-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "3.6 MB" }
-  ],
-  ciarini: [
-    { file: "ciarini-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "690 KB" }
-  ],
-  bernabe: [
-    { file: "handout-bernabe.pdf", title: { en: "Handout", it: "Handout" }, type: "PDF", size: "6.2 MB" }
-  ],
-  tripaldi: [
-    { file: "tripaldi-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "675 KB" }
-  ],
-  // calame: [
-  //   { file: "calame-handout.pdf", title: { en: "Handout", it: "Handout" }, type: "PDF", size: "1.2 MB" },
-  //   { file: "calame-slides.pptx", title: { en: "Slides", it: "Slide" }, type: "PPTX", size: "18 MB" }
-  // ],
+  // All speakers' materials were taken off the site on 2026-11-28 (files removed
+  // from the release; private copy on OneDrive › Convegno Novembre ›
+  // "Materiali relatori (copia dal sito)"). To bring one back, re-upload it
+  // and add e.g.:  tripaldi: [ { file: "tripaldi-slides.pdf", title: { en: "Slides", it: "Slide" }, type: "PDF", size: "675 KB" } ],
 };
 
 (function () {
